@@ -17,7 +17,7 @@ and suggest `/wiki-update` instead — do not re-init.
 **Survey the repo** (read, do not guess):
 ```bash
 ls -la; cat README.md 2>/dev/null; ls docs/ 2>/dev/null
-cat CLAUDE.md 2>/dev/null
+cat AGENTS.md CLAUDE.md 2>/dev/null
 git log --oneline -20
 ```
 Map the top-level code layout (crates/packages/modules), the docs surface, and
@@ -46,8 +46,10 @@ python3 <sunto>/bin/wiki-lint --manifest wiki/ > wiki/manifest.json
 ```
 Set `wiki.toml` `visibility` to match the repo (public repo ⇒ `public`).
 
-**Install the CLAUDE.md stanza.** Append the contents of
-`templates/CLAUDE-stanza.md` to the repo's `CLAUDE.md` (create it if absent).
+**Install the brief stanza.** Append the contents of
+`templates/CLAUDE-stanza.md` to the repo's `AGENTS.md`, the canonical brief
+(create it if absent). `CLAUDE.md` stays exactly `@AGENTS.md`; never write the
+stanza into it.
 
 **End clean.**
 ```bash
