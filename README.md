@@ -16,7 +16,7 @@ loses conflicts with code and docs.
    marketplace, or point Claude Code at it directly.
 2. **Initialize a repo's wiki.** In the target repo, run `/wiki-init`. It surveys
    the repo, proposes a 5–15 page list, writes seed pages, `wiki.toml`,
-   `INDEX.md`, and `manifest.json`, and installs the CLAUDE.md stanza.
+   `INDEX.md`, and `manifest.json`, and installs the AGENTS.md stanza.
 3. **Keep it fresh.** After substantive work run `/wiki-update`; adjudicate
    staleness with `/wiki-verify`; prune with `/wiki-gc`; publish with
    `/wiki-export`.

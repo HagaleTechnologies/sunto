@@ -196,10 +196,10 @@ content hashes) so they can.
 
 Skills are prompts, not code — but their *obligations* are normative:
 
-- **`/wiki-init`**: survey repo (README, docs, CLAUDE.md, code layout, recent
+- **`/wiki-init`**: survey repo (README, docs, AGENTS.md, code layout, recent
   git history) → propose page list to the user → write seed pages (`overview`
   + top subsystems/gotchas/interfaces; target 5–15, never exhaustive) → INDEX,
-  wiki.toml, manifest → install CLAUDE.md stanza (§10) → run lint clean.
+  wiki.toml, manifest → install the AGENTS.md stanza (§10) → run lint clean.
   Init MUST route, not copy: content already normative in docs/ becomes
   pointers. On doc-heavy repos (BeatScope), init produces mostly
   `decision-digest`/`interface` pointer pages — that is correct, not thin.
@@ -224,7 +224,7 @@ Skills are prompts, not code — but their *obligations* are normative:
   `export_max_bytes`, default 400 KB; over cap ⇒ drop `question`/`runbook`
   kinds first, then fail loudly rather than truncate silently).
 
-## 10. CLAUDE.md stanza (standard text, installed by init)
+## 10. AGENTS.md stanza (standard text, installed by init)
 
 ```markdown
 ## Knowledge wiki
@@ -236,7 +236,8 @@ into docs/ if normative — the wiki points, it never restates). The wiki is
 descriptive and always loses conflicts with code and docs/.
 ```
 
-Fleet rule: CLAUDE.md ≤ ~100 lines; this stanza is 5 lines — exactly fits.
+Fleet rule: the instruction brief (`AGENTS.md`; `CLAUDE.md` is exactly
+`@AGENTS.md`) ≤ ~100 lines; this stanza is 5 lines — exactly fits.
 The stanza must not be lengthened.
 
 ## 11. Versioning

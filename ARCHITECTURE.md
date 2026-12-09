@@ -11,7 +11,7 @@ themselves. That is a design requirement, not an accident.
 
 ```
 <repo>/
-├── CLAUDE.md            # gains the standard wiki stanza (SPEC §8)
+├── AGENTS.md            # gains the standard wiki stanza (SPEC §10)
 └── wiki/
     ├── INDEX.md         # one line per page — the only always-read file
     ├── wiki.toml        # repo name, visibility, cap overrides
@@ -55,7 +55,7 @@ work session ──> /wiki-update distills:
                    ├── belongs in code/docs/dispensa?  → put it THERE, wiki gets a pointer at most
                    ├── already covered?                → update that page (or nothing)
                    └── else                            → new page + INDEX line
-reading path:    CLAUDE.md stanza → INDEX.md → open only the pages that match the task
+reading path:    AGENTS.md stanza → INDEX.md → open only the pages that match the task
 ```
 
 The routing question ("does this belong here?") is the same discipline as the
@@ -82,7 +82,7 @@ sunto/
 │   └── plugin.json
 ├── bin/wiki-lint            # Python 3, stdlib-only (SPEC §6) — schema, links,
 │                            #   caps, staleness compute, manifest emit
-├── templates/               # page-kind templates + wiki.toml + CLAUDE.md stanza
+├── templates/               # page-kind templates + wiki.toml + AGENTS.md stanza
 ├── schema/wiki-manifest.v1.schema.json
 └── fixtures/                # a golden mini-wiki: lint round-trip + staleness cases
 ```
