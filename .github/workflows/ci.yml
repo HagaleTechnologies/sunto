@@ -184,8 +184,8 @@ jobs:
             echo "::error::codex-clean gate result was '$result', not success or skipped -- failing test explicitly so a genuine gate failure can't be mistaken for a legitimate skip and admitted past this required check."
             exit 1
           fi
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.x'
       - name: wiki-lint fixture check (expect exit 1, WK-L10)

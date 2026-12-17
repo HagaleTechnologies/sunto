@@ -117,8 +117,9 @@ jobs:
       # CODEX_REVIEW_PAT, not GITHUB_TOKEN: a merge attributed to GITHUB_TOKEN suppresses
       # downstream push-triggered events (GitHub's anti-recursion guard) -- any push-triggered
       # workflow needs to fire for a queue-merged commit exactly like any other push to main.
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
+          persist-credentials: false
           sparse-checkout: .github/scripts
           sparse-checkout-cone-mode: false
       - name: Handle a manual needs-review label/unlabel event
@@ -220,8 +221,9 @@ jobs:
       group: auto-merge-${{ needs.resolve-dependabot-pr.outputs.pr_number }}
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
+          persist-credentials: false
           sparse-checkout: .github/scripts
           sparse-checkout-cone-mode: false
       - name: Retry admission for the classified PR
